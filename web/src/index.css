@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-heading: 'Dancing Script', cursive;
+  --font-body: 'Inter', sans-serif;
+  --color-primary: #ffb7c5; /* Rose Gold/Pink */
+  --color-accent: #e11d48; /* Deep Red */
+  --bg-dark: #1a0b12;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  background: var(--bg-dark);
+  color: #fff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2d1b2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #5c3a4d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffb7c5;
+}
